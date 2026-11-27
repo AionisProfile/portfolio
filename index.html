@@ -8,6 +8,13 @@
 <meta property="og:title" content="Софья Говорущенко — SMM, таргет и AI-контент">
 <meta property="og:description" content="Привожу клиентов и продажи через соцсети. Кейсы: RoDaSoleil, Biblioteka Lounge, Lucky Burger, Tattoo Studio 44, AIONIS.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://aionisprofile.github.io/portfolio/">
+<meta property="og:image" content="https://aionisprofile.github.io/portfolio/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://aionisprofile.github.io/portfolio/og.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%23E7B8C6'/%3E%3Ctext x='50' y='66' font-size='46' text-anchor='middle' font-family='Georgia,serif' font-style='italic' fill='%233A2836'%3ES%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -36,6 +43,7 @@
     font-size: 16px;
     line-height: 1.6;
     -webkit-font-smoothing: antialiased;
+    font-variant-numeric: lining-nums;
   }
   a { color: inherit; text-decoration: none; }
   img { display: block; max-width: 100%; }
@@ -187,6 +195,7 @@
   .case-link:hover span { transform: translateX(4px); }
 
   .sub-row { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; margin: 64px 0 22px; }
+  #ai-block.first .sub-row { margin-top: 0; }
   .sub-head { font-family: var(--serif); font-style: italic; font-size: 34px; font-weight: 500; }
   .case-links { margin-top: auto; display: flex; gap: 22px; flex-wrap: wrap; }
   .case-links .case-link { margin-top: 0; }
@@ -236,11 +245,38 @@
   footer { padding: 36px 0 48px; font-size: 14px; color: var(--ink-2); }
   footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 
+  /* marquee */
+  .marquee { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); overflow: hidden; padding: 18px 0; background: rgba(255,255,255,.45); }
+  .marquee-track { display: flex; width: max-content; animation: marquee 38s linear infinite; }
+  .marquee:hover .marquee-track { animation-play-state: paused; }
+  .marquee-group { display: flex; align-items: center; gap: 34px; padding-right: 34px; flex-shrink: 0; }
+  .marquee-group span { font-family: var(--serif); font-size: 28px; font-weight: 500; white-space: nowrap; color: var(--ink); }
+  .marquee-group span:nth-child(4n+1) { font-style: italic; color: var(--rose-deep); }
+  .marquee-group i { font-style: normal; color: var(--rose); font-size: 14px; }
+  @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+  /* process */
+  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; counter-reset: step; }
+  .step {
+    position: relative; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 28px 26px 30px; overflow: hidden;
+  }
+  .step .n { font-family: var(--serif); font-style: italic; font-size: 64px; line-height: 1; color: var(--rose); opacity: .55; margin-bottom: 18px; }
+  .step h3 { font-size: 19px; font-weight: 700; margin-bottom: 10px; }
+  .step p { color: var(--ink-2); font-size: 15px; }
+  .step::after {
+    content: ""; position: absolute; left: 26px; right: 26px; bottom: 0; height: 3px; border-radius: 3px 3px 0 0;
+    background: linear-gradient(90deg, var(--rose), var(--rose-deep)); transform: scaleX(0); transform-origin: left;
+    transition: transform .9s ease .2s;
+  }
+  .step.in::after { transform: scaleX(1); }
+
   /* reveal */
   .reveal { opacity: 0; transform: translateY(24px); transition: opacity .8s ease, transform .8s ease; }
   .reveal.in { opacity: 1; transform: none; }
   @media (prefers-reduced-motion: reduce) {
     .reveal { opacity: 1; transform: none; transition: none; }
+    .marquee-track { animation: none; flex-wrap: wrap; width: auto; }
     html { scroll-behavior: auto; }
   }
 
@@ -249,7 +285,7 @@
     .hero-grid, .about-grid { grid-template-columns: 1fr; gap: 40px; }
     .polaroid { margin: 0 auto; max-width: 300px; }
     .stats { grid-template-columns: repeat(2, 1fr); }
-    .skills { grid-template-columns: repeat(2, 1fr); }
+    .skills, .steps { grid-template-columns: repeat(2, 1fr); }
     .case.wide { grid-template-columns: 1fr; }
     .exp-row { grid-template-columns: 1fr; gap: 6px; }
     .nav-links { display: none; }
@@ -261,7 +297,8 @@
     h1 em { padding-left: .3em; }
     section { padding: 64px 0; }
     .about, .contact { border-radius: 28px; }
-    .cases, .stats, .skills { grid-template-columns: 1fr; }
+    .cases, .stats, .skills, .steps { grid-template-columns: 1fr; }
+    .marquee-group span { font-size: 22px; }
     .stat .num { font-size: 48px; }
     .cover { min-height: 180px; }
     .cover .c-name { font-size: 44px; }
@@ -271,7 +308,7 @@
   @media print {
     @page { margin: 14mm; }
     body { background: #fff; font-size: 11pt; }
-    .nav, .hero-actions, .contact-links .btn-print, .hero::before, .contact::before, footer { display: none !important; }
+    .nav, .marquee, .hero-actions, .contact-links .btn-print, .hero::before, .contact::before, footer { display: none !important; }
     .reveal { opacity: 1 !important; transform: none !important; }
     section, .hero { padding: 18px 0; }
     .about, .contact { border-radius: 0; background: #fff; color: var(--ink); }
@@ -293,6 +330,7 @@
     <div class="nav-links">
       <a href="#about">Обо мне</a>
       <a href="#cases">Кейсы</a>
+      <a href="#process">Подход</a>
       <a href="#experience">Опыт</a>
       <a href="#skills">Навыки</a>
     </div>
@@ -303,10 +341,10 @@
 <header class="hero" id="top">
   <div class="wrap hero-grid">
     <div>
-      <span class="eyebrow">SMM · таргет · AI-контент</span>
+      <span class="eyebrow" id="h-eyebrow">SMM · таргет · AI-контент</span>
       <h1>Софья <em>Говорущенко</em></h1>
-      <p class="role">SMM-маркетолог и таргетолог</p>
-      <p class="offer">Привожу клиентов и продажи через соцсети: <b>−36% к стоимости заявки</b> для бренда купальников, <b>+140% заказов доставки</b> для ресторана.</p>
+      <p class="role" id="h-role">SMM-маркетолог и таргетолог</p>
+      <p class="offer" id="h-offer">Привожу клиентов и продажи через соцсети: <b>−36% к стоимости заявки</b> для бренда купальников, <b>+140% заказов доставки</b> для ресторана.</p>
       <div class="chips">
         <span class="chip">4+ года в SMM</span>
         <span class="chip">Грузия и Черногория</span>
@@ -327,6 +365,13 @@
     </figure>
   </div>
 </header>
+
+<div class="marquee" aria-label="Бренды, с которыми я работала">
+  <div class="marquee-track">
+    <div class="marquee-group"><span>S7 Airlines</span><i>✦</i><span>RoDaSoleil</span><i>✦</i><span>Marketing 44</span><i>✦</i><span>Biblioteka Lounge</span><i>✦</i><span>Lucky Burger</span><i>✦</i><span>Lucky Karaoke</span><i>✦</i><span>Tattoo Studio 44</span><i>✦</i><span>AIONIS</span><i>✦</i><span>Vista</span><i>✦</i><span>Lounge.ge</span><i>✦</i><span>SM_Investment</span><i>✦</i><span>Astory.Grooming</span><i>✦</i></div>
+    <div class="marquee-group" aria-hidden="true"><span>S7 Airlines</span><i>✦</i><span>RoDaSoleil</span><i>✦</i><span>Marketing 44</span><i>✦</i><span>Biblioteka Lounge</span><i>✦</i><span>Lucky Burger</span><i>✦</i><span>Lucky Karaoke</span><i>✦</i><span>Tattoo Studio 44</span><i>✦</i><span>AIONIS</span><i>✦</i><span>Vista</span><i>✦</i><span>Lounge.ge</span><i>✦</i><span>SM_Investment</span><i>✦</i><span>Astory.Grooming</span><i>✦</i></div>
+  </div>
+</div>
 
 <main>
 
@@ -358,12 +403,12 @@
         </div>
       </div>
       <div class="stats">
-        <div class="stat reveal"><div class="num">4+</div><div class="lbl">года в SMM</div><div class="src">с 2022 года, Грузия и Черногория</div></div>
-        <div class="stat reveal"><div class="num">−36%</div><div class="lbl">стоимость заявки</div><div class="src">RoDaSoleil: с 2,85€ до 1,83€</div></div>
-        <div class="stat reveal"><div class="num">+220%</div><div class="lbl">бронирований столиков</div><div class="src">Biblioteka Lounge</div></div>
-        <div class="stat reveal"><div class="num">+140%</div><div class="lbl">заказов на доставку</div><div class="src">Lucky Burger</div></div>
-        <div class="stat reveal"><div class="num">14€ <small>→</small> 22€</div><div class="lbl">средний чек</div><div class="src">Lucky Burger</div></div>
-        <div class="stat reveal"><div class="num">×7</div><div class="lbl">рост аудитории</div><div class="src">Tattoo Studio 44: с 700 до 5 000+</div></div>
+        <div class="stat reveal"><div class="num" data-to="4" data-suffix="+">4+</div><div class="lbl">года в SMM</div><div class="src">с 2022 года, Грузия и Черногория</div></div>
+        <div class="stat reveal"><div class="num" data-to="36" data-prefix="−" data-suffix="%">−36%</div><div class="lbl">стоимость заявки</div><div class="src">RoDaSoleil: с 2,85€ до 1,83€</div></div>
+        <div class="stat reveal"><div class="num" data-to="220" data-prefix="+" data-suffix="%">+220%</div><div class="lbl">бронирований столиков</div><div class="src">Biblioteka Lounge</div></div>
+        <div class="stat reveal"><div class="num" data-to="140" data-prefix="+" data-suffix="%">+140%</div><div class="lbl">заказов на доставку</div><div class="src">Lucky Burger</div></div>
+        <div class="stat reveal"><div class="num">14€ <small>→</small> <span data-to="22" data-from="14" data-suffix="€">22€</span></div><div class="lbl">средний чек</div><div class="src">Lucky Burger</div></div>
+        <div class="stat reveal"><div class="num" data-to="7" data-prefix="×">×7</div><div class="lbl">рост аудитории</div><div class="src">Tattoo Studio 44: с 700 до 5 000+</div></div>
       </div>
     </div>
   </section>
@@ -379,10 +424,13 @@
         <p class="sec-sub">У каждого бренда своя история. Вот несколько моих — с тем, что я делала, и тем, к чему это привело.</p>
       </div>
 
-      <div class="cases">
+      <div class="sub-row client-title reveal" hidden>
+        <h3 class="sub-head">Клиентские проекты</h3>
+      </div>
+      <div class="cases" id="client-cases">
 
         <!-- RoDaSoleil -->
-        <article class="case wide reveal">
+        <article data-case="rodasoleil" class="case wide reveal">
           <div class="cover g1">
             <span class="c-tag">Купальники · Черногория</span>
             <span class="c-name">RoDaSoleil</span>
@@ -404,7 +452,7 @@
         </article>
 
         <!-- Biblioteka -->
-        <article class="case reveal">
+        <article data-case="biblioteka" class="case reveal">
           <div class="cover g2">
             <span class="c-tag">Лаунж-бар · Черногория</span>
             <span class="c-name">Biblioteka Lounge</span>
@@ -426,7 +474,7 @@
         </article>
 
         <!-- Lucky -->
-        <article class="case reveal">
+        <article data-case="lucky" class="case reveal">
           <div class="cover g3">
             <span class="c-tag">Ресторан и караоке · Будва · с 2024</span>
             <span class="c-name">Lucky Burger &amp; Karaoke</span>
@@ -451,7 +499,7 @@
         </article>
 
         <!-- Tattoo 44 -->
-        <article class="case reveal">
+        <article data-case="tattoo" class="case reveal">
           <div class="cover g4">
             <span class="c-tag">Тату-студия · Черногория · с 2025</span>
             <span class="c-name">Tattoo Studio 44</span>
@@ -473,7 +521,7 @@
         </article>
 
         <!-- AIONIS -->
-        <article class="case reveal">
+        <article data-case="aionis" class="case reveal">
           <div class="cover g5">
             <span class="c-tag">Fashion e-commerce · Грузия</span>
             <span class="c-name">AIONIS</span>
@@ -495,7 +543,7 @@
         </article>
 
         <!-- Marketing 44 -->
-        <article class="case reveal">
+        <article data-case="m44" class="case reveal">
           <div class="cover g6">
             <span class="c-tag">Маркетинговое агентство · Черногория</span>
             <span class="c-name">Marketing 44</span>
@@ -517,7 +565,7 @@
         </article>
 
         <!-- Vista -->
-        <article class="case reveal">
+        <article data-case="vista" class="case reveal">
           <div class="cover g7">
             <span class="c-tag">Ресторан · Будва · с 2026</span>
             <span class="c-name">Vista</span>
@@ -540,6 +588,7 @@
 
       </div>
 
+      <div id="ai-block">
       <div class="sub-row reveal">
         <h3 class="sub-head">AI-контент и виртуальные блогеры</h3>
         <a class="btn btn-dark btn-sm" href="https://drive.google.com/drive/folders/16aV0JxiPfvx3H2_xVvtIof0KrK6bBtkk" target="_blank" rel="noopener">Смотреть мои AI-видео <span>→</span></a>
@@ -590,15 +639,51 @@
         </article>
 
       </div>
+      </div>
     </div>
   </section>
 
-  <!-- 04 ОПЫТ -->
+  <!-- 04 ПОДХОД -->
+  <section id="process" style="padding-top: 0;">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <div class="sec-num">04 / Подход</div>
+          <h2>Как я <em>работаю</em></h2>
+        </div>
+        <p class="sec-sub">Не просто красивая лента, а система, где каждый шаг ведёт к заявкам и продажам.</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <div class="n">01</div>
+          <h3>Стратегия</h3>
+          <p>Разбираю бизнес, аудиторию и конкурентов. Определяю позиционирование и составляю контент-план.</p>
+        </div>
+        <div class="step reveal">
+          <div class="n">02</div>
+          <h3>Контент и съёмки</h3>
+          <p>Организую съёмки, пишу сценарии, снимаю Reels. Подключаю блогеров и AI-визуал.</p>
+        </div>
+        <div class="step reveal">
+          <div class="n">03</div>
+          <h3>Таргет</h3>
+          <p>Запускаю и оптимизирую рекламу, чтобы снижать стоимость заявки и приводить клиентов.</p>
+        </div>
+        <div class="step reveal">
+          <div class="n">04</div>
+          <h3>Аналитика</h3>
+          <p>Считаю заявки, бронирования и стоимость. То, что работает, масштабирую.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 ОПЫТ -->
   <section id="experience" style="padding-top: 0;">
     <div class="wrap">
       <div class="sec-head reveal">
         <div>
-          <div class="sec-num">04 / Опыт</div>
+          <div class="sec-num">05 / Опыт</div>
           <h2>Где ещё <em>я работала</em></h2>
         </div>
       </div>
@@ -632,7 +717,7 @@
     <div class="wrap">
       <div class="sec-head reveal">
         <div>
-          <div class="sec-num">05 / Навыки</div>
+          <div class="sec-num">06 / Навыки</div>
           <h2>Что <em>всегда со мной</em></h2>
         </div>
       </div>
@@ -676,7 +761,7 @@
   <section id="contact-wrap" style="padding-top: 0;">
     <div class="wrap">
       <div class="contact reveal" id="contact">
-        <div class="sec-num">06 / Сотрудничество</div>
+        <div class="sec-num">07 / Сотрудничество</div>
         <h2>Let’s work <em>together</em> ✦</h2>
         <p>Давайте создадим что-то красивое и полезное.</p>
         <div class="contact-links">
@@ -716,6 +801,76 @@
   } else {
     items.forEach((el) => el.classList.add('in'));
   }
+  // ---------- версии под вакансии: ?role=smm | target | ai ----------
+  const ROLES = {
+    smm: {
+      title: 'Софья Говорущенко — SMM-менеджер',
+      eyebrow: 'SMM · контент · продвижение',
+      role: 'SMM-менеджер · Lead SMM',
+      offer: 'Веду соцсети от стратегии до результата: <b>+220% бронирований</b> для лаунж-бара, <b>+2 800 подписчиков органически</b> за 3–4 месяца без рекламы.',
+      order: ['biblioteka', 'rodasoleil', 'lucky', 'tattoo', 'aionis', 'vista', 'm44']
+    },
+    target: {
+      title: 'Софья Говорущенко — таргетолог',
+      eyebrow: 'Таргет · performance · SMM',
+      role: 'Таргетолог и SMM-маркетолог',
+      offer: 'Снижаю стоимость заявки и привожу продажи: <b>−36% к стоимости заявки</b> для бренда купальников (2,85€ → 1,83€), <b>подписчик ≈0,15€</b> для fashion e-commerce.',
+      order: ['rodasoleil', 'aionis', 'lucky', 'tattoo', 'biblioteka', 'vista', 'm44']
+    },
+    ai: {
+      title: 'Софья Говорущенко — AI Content Creator',
+      eyebrow: 'AI-контент · виртуальные блогеры · SMM',
+      role: 'AI Content Creator',
+      offer: 'Создаю реалистичные AI-фото и видео в Seedance и Kling AI: мой AI-персонаж набрал <b>1 510 подписчиков без рекламы</b> и <b>112 200 просмотров</b> у топ-видео.',
+      order: ['aionis', 'rodasoleil', 'biblioteka', 'lucky', 'tattoo', 'vista', 'm44'],
+      aiFirst: true
+    }
+  };
+  const roleKey = (new URLSearchParams(location.search).get('role') || '').toLowerCase();
+  const R = ROLES[roleKey];
+  if (R) {
+    document.title = R.title;
+    document.getElementById('h-eyebrow').textContent = R.eyebrow;
+    document.getElementById('h-role').textContent = R.role;
+    document.getElementById('h-offer').innerHTML = R.offer;
+    const grid = document.getElementById('client-cases');
+    R.order.forEach((key, i) => {
+      const el = grid.querySelector(`[data-case="${key}"]`);
+      if (!el) return;
+      el.classList.toggle('wide', i === 0);
+      grid.appendChild(el);
+    });
+    if (R.aiFirst) {
+      const ai = document.getElementById('ai-block');
+      const title = document.querySelector('.client-title');
+      ai.classList.add('first');
+      title.hidden = false;
+      grid.parentNode.insertBefore(ai, title);
+    }
+  }
+
+  // ---------- анимированные цифры ----------
+  const nums = document.querySelectorAll('[data-to]');
+  const fmt = (v) => String(v).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+  const run = (el) => {
+    const to = +el.dataset.to, from = +(el.dataset.from || 0);
+    const pre = el.dataset.prefix || '', suf = el.dataset.suffix || '';
+    const dur = 1400, t0 = performance.now();
+    const tick = (t) => {
+      const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3);
+      el.textContent = pre + fmt(Math.round(from + (to - from) * e)) + suf;
+      if (k < 1) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  };
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if ('IntersectionObserver' in window && !reduce) {
+    const io2 = new IntersectionObserver((entries) => {
+      entries.forEach((e) => { if (e.isIntersecting) { run(e.target); io2.unobserve(e.target); } });
+    }, { threshold: 0.6 });
+    nums.forEach((el) => io2.observe(el));
+  }
+
   // при печати показать всё
   window.addEventListener('beforeprint', () => items.forEach((el) => el.classList.add('in')));
 </script>
