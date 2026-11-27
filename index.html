@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Софья Говорущенко — SMM, таргет и AI-контент</title>
+<meta name="description" content="SMM-маркетолог и таргетолог. 4+ года в SMM: рестораны, fashion, e-commerce в Грузии и Черногории. Кейсы с цифрами, AI-контент и виртуальные блогеры.">
+<meta property="og:title" content="Софья Говорущенко — SMM, таргет и AI-контент">
+<meta property="og:description" content="Привожу клиентов и продажи через соцсети. Кейсы: RoDaSoleil, Biblioteka Lounge, Lucky Burger, Tattoo Studio 44, AIONIS.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%23E7B8C6'/%3E%3Ctext x='50' y='66' font-size='46' text-anchor='middle' font-family='Georgia,serif' font-style='italic' fill='%233A2836'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #FBF5F2;
+    --bg-2: #F6E9E6;
+    --card: #FFFFFF;
+    --ink: #2F2230;
+    --ink-2: #6E5D6B;
+    --line: #EBDCDD;
+    --rose: #D48BA3;
+    --rose-deep: #B2607E;
+    --plum: #4A2E45;
+    --radius: 22px;
+    --serif: "Cormorant Garamond", Georgia, serif;
+    --sans: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: var(--sans);
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; text-decoration: none; }
+  img { display: block; max-width: 100%; }
+  .wrap { width: min(1160px, 100% - 48px); margin: 0 auto; }
+
+  /* ---------- nav ---------- */
+  .nav {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(251, 245, 242, .82);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid transparent;
+    transition: border-color .3s;
+  }
+  .nav.scrolled { border-color: var(--line); }
+  .nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+  .logo { font-family: var(--serif); font-style: italic; font-size: 26px; font-weight: 600; letter-spacing: .5px; }
+  .nav-links { display: flex; gap: 30px; font-size: 14px; color: var(--ink-2); }
+  .nav-links a:hover { color: var(--ink); }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 13px 24px; border-radius: 999px;
+    font-weight: 600; font-size: 15px; cursor: pointer;
+    border: 1px solid var(--ink); transition: transform .2s, background .2s, color .2s;
+    font-family: var(--sans);
+  }
+  .btn:hover { transform: translateY(-2px); }
+  .btn-dark { background: var(--ink); color: #fff; }
+  .btn-dark:hover { background: var(--plum); }
+  .btn-light { background: transparent; color: var(--ink); }
+  .btn-light:hover { background: #fff; }
+  .btn-sm { padding: 9px 18px; font-size: 14px; }
+
+  /* ---------- hero ---------- */
+  .hero { padding: 72px 0 96px; position: relative; overflow: hidden; }
+  .hero::before {
+    content: ""; position: absolute; width: 620px; height: 620px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(231, 184, 198, .55), rgba(231, 184, 198, 0) 70%);
+    top: -160px; right: -120px; z-index: -1;
+  }
+  .hero-grid { display: grid; grid-template-columns: 1.25fr .75fr; gap: 64px; align-items: center; }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-size: 12px; letter-spacing: 2.4px; text-transform: uppercase; color: var(--ink-2); font-weight: 600;
+  }
+  .eyebrow::before { content: ""; width: 28px; height: 1px; background: var(--rose-deep); }
+  h1 {
+    font-family: var(--serif); font-weight: 500;
+    font-size: clamp(56px, 8.4vw, 112px); line-height: .92; letter-spacing: -1.5px;
+    margin: 22px 0 26px;
+  }
+  h1 em { font-style: italic; color: var(--rose-deep); display: block; padding-left: .6em; }
+  .role { font-size: 21px; font-weight: 600; margin-bottom: 12px; }
+  .offer { font-size: 18px; color: var(--ink-2); max-width: 560px; margin-bottom: 26px; }
+  .offer b { color: var(--ink); font-weight: 600; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 34px; }
+  .chip {
+    font-size: 13px; padding: 7px 14px; border-radius: 999px;
+    background: #fff; border: 1px solid var(--line); color: var(--ink-2);
+  }
+  .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+
+  .polaroid {
+    background: #fff; padding: 14px 14px 18px; border-radius: 6px;
+    box-shadow: 0 30px 60px -20px rgba(74, 46, 69, .28), 0 2px 6px rgba(74, 46, 69, .06);
+    transform: rotate(3deg); max-width: 340px; margin-left: auto;
+    transition: transform .4s;
+  }
+  .polaroid:hover { transform: rotate(0deg) translateY(-4px); }
+  .polaroid .photo {
+    aspect-ratio: 4 / 5; border-radius: 2px; overflow: hidden;
+    background: linear-gradient(160deg, #E9C6D1, #B98AA6);
+  }
+  .polaroid .photo img { width: 100%; height: 100%; object-fit: cover; }
+  .polaroid figcaption {
+    font-family: var(--serif); font-style: italic; font-size: 26px; text-align: center; margin-top: 10px; color: var(--plum);
+  }
+
+  /* ---------- sections ---------- */
+  section { padding: 96px 0; }
+  .sec-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 48px; flex-wrap: wrap; }
+  .sec-num { font-size: 12px; letter-spacing: 2.4px; text-transform: uppercase; color: var(--rose-deep); font-weight: 700; margin-bottom: 14px; }
+  h2 { font-family: var(--serif); font-weight: 500; font-size: clamp(38px, 5vw, 60px); line-height: 1; letter-spacing: -.5px; }
+  h2 em { font-style: italic; color: var(--rose-deep); }
+  .sec-sub { color: var(--ink-2); max-width: 420px; }
+
+  /* about */
+  .about { background: var(--bg-2); border-radius: 40px; }
+  .about-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 64px; align-items: start; }
+  .about-text p { font-size: 18px; margin-bottom: 18px; color: var(--ink-2); }
+  .about-text p:first-child { color: var(--ink); font-size: 21px; font-weight: 500; }
+  .about-text strong { color: var(--ink); font-weight: 600; }
+
+  /* numbers */
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .stat {
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 28px 28px 24px; display: flex; flex-direction: column; gap: 6px;
+  }
+  .stat .num { font-family: var(--serif); font-size: 58px; line-height: 1; font-weight: 600; letter-spacing: -1px; }
+  .stat .num small { font-size: .55em; }
+  .stat .lbl { font-weight: 600; }
+  .stat .src { font-size: 13px; color: var(--ink-2); }
+
+  /* cases */
+  .cases { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+  .case {
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+    overflow: hidden; display: flex; flex-direction: column;
+    transition: transform .3s, box-shadow .3s;
+  }
+  .case:hover { transform: translateY(-4px); box-shadow: 0 24px 50px -24px rgba(74, 46, 69, .25); }
+  .case.wide { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; }
+  .cover {
+    position: relative; min-height: 230px; padding: 24px;
+    display: flex; flex-direction: column; justify-content: space-between;
+    color: #fff; overflow: hidden;
+  }
+  .cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .cover .c-tag { position: relative; font-size: 12px; letter-spacing: 1.6px; text-transform: uppercase; font-weight: 700; opacity: .9; }
+  .cover .c-name { position: relative; font-family: var(--serif); font-style: italic; font-size: 54px; line-height: 1; font-weight: 500; }
+  .cover .note {
+    position: absolute; top: 20px; right: 20px; background: rgba(255, 255, 255, .92); color: var(--plum);
+    font-family: var(--serif); font-style: italic; font-size: 18px; padding: 4px 14px; border-radius: 999px;
+  }
+  .g1 { background: linear-gradient(135deg, #E7A9B9 0%, #C77D98 55%, #8E4C6C 100%); }
+  .g2 { background: linear-gradient(135deg, #3E2A3C 0%, #6B4560 60%, #A8738E 100%); }
+  .g3 { background: linear-gradient(135deg, #F0B57C 0%, #E07E62 60%, #B14F4F 100%); }
+  .g4 { background: linear-gradient(135deg, #2B2B2F 0%, #4B4049 60%, #7D6470 100%); }
+  .g5 { background: linear-gradient(135deg, #D9C2B0 0%, #B5927D 55%, #7A5A4B 100%); }
+  .g6 { background: linear-gradient(135deg, #C9B6D8 0%, #9C86B8 55%, #64507F 100%); }
+  .g7 { background: linear-gradient(135deg, #B7C9A8 0%, #87A07A 55%, #566C4E 100%); }
+  .g8 { background: linear-gradient(135deg, #1D1B2E 0%, #3D2F63 55%, #8A5FB0 100%); }
+  .g9 { background: linear-gradient(135deg, #2A1420 0%, #7A1F3D 55%, #D04D6E 100%); }
+
+  .case-body { padding: 26px 28px 28px; display: flex; flex-direction: column; gap: 16px; flex: 1; }
+  .case-meta { font-size: 13px; color: var(--ink-2); }
+  .metric { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; padding-bottom: 16px; border-bottom: 1px solid var(--line); }
+  .metric .num { font-family: var(--serif); font-size: 46px; line-height: 1; font-weight: 600; letter-spacing: -.5px; }
+  .metric .lbl { font-size: 14px; color: var(--ink-2); font-weight: 500; }
+  .case h4 { font-size: 12px; letter-spacing: 1.6px; text-transform: uppercase; color: var(--rose-deep); font-weight: 700; margin-bottom: 8px; }
+  .case ul { list-style: none; display: flex; flex-direction: column; gap: 6px; }
+  .case li { padding-left: 18px; position: relative; font-size: 15px; }
+  .case li::before { content: "✦"; position: absolute; left: 0; top: 1px; font-size: 10px; color: var(--rose); }
+  .case .result { font-size: 15px; }
+  .case .result b { font-weight: 700; }
+  .case-link { margin-top: auto; padding-top: 6px; font-weight: 600; font-size: 14px; display: inline-flex; gap: 6px; align-items: center; }
+  .case-link span { transition: transform .2s; }
+  .case-link:hover span { transform: translateX(4px); }
+
+  .sub-head { font-family: var(--serif); font-style: italic; font-size: 34px; margin: 64px 0 22px; }
+
+  /* experience */
+  .exp { border-top: 1px solid var(--line); }
+  .exp-row {
+    display: grid; grid-template-columns: 1fr 1.1fr 1.6fr; gap: 24px;
+    padding: 26px 0; border-bottom: 1px solid var(--line); align-items: baseline;
+  }
+  .exp-row .co { font-family: var(--serif); font-size: 30px; font-weight: 600; line-height: 1.1; }
+  .exp-row .pos { font-weight: 600; }
+  .exp-row .pos small { display: block; font-weight: 400; color: var(--ink-2); font-size: 14px; margin-top: 2px; }
+  .exp-row .desc { color: var(--ink-2); }
+
+  /* skills */
+  .skills { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .skill {
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px;
+  }
+  .skill h3 { font-family: var(--serif); font-size: 28px; font-weight: 600; margin-bottom: 16px; }
+  .skill ul { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; }
+  .skill li { font-size: 13px; padding: 6px 12px; border-radius: 999px; background: var(--bg); border: 1px solid var(--line); }
+
+  /* contact */
+  .contact {
+    background: var(--plum); color: #fff; border-radius: 40px; padding: 88px 0; text-align: center;
+    position: relative; overflow: hidden;
+  }
+  .contact::before {
+    content: ""; position: absolute; width: 520px; height: 520px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(212, 139, 163, .45), rgba(212, 139, 163, 0) 70%);
+    left: -140px; bottom: -220px;
+  }
+  .contact .sec-num { color: #E7B8C6; }
+  .contact h2 { font-size: clamp(44px, 6vw, 76px); margin-bottom: 18px; position: relative; }
+  .contact h2 em { color: #E7B8C6; }
+  .contact p { color: rgba(255, 255, 255, .75); font-size: 18px; margin-bottom: 36px; position: relative; }
+  .contact-links { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; position: relative; }
+  .contact .btn { border-color: rgba(255, 255, 255, .5); color: #fff; background: transparent; }
+  .contact .btn:hover { background: #fff; color: var(--plum); }
+  .contact .btn.btn-pink { background: #E7B8C6; border-color: #E7B8C6; color: var(--plum); }
+  .contact .btn.todo { border-style: dashed; }
+
+  footer { padding: 36px 0 48px; font-size: 14px; color: var(--ink-2); }
+  footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+
+  /* reveal */
+  .reveal { opacity: 0; transform: translateY(24px); transition: opacity .8s ease, transform .8s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) {
+    .reveal { opacity: 1; transform: none; transition: none; }
+    html { scroll-behavior: auto; }
+  }
+
+  /* responsive */
+  @media (max-width: 980px) {
+    .hero-grid, .about-grid { grid-template-columns: 1fr; gap: 40px; }
+    .polaroid { margin: 0 auto; max-width: 300px; }
+    .stats { grid-template-columns: repeat(2, 1fr); }
+    .skills { grid-template-columns: repeat(2, 1fr); }
+    .case.wide { grid-template-columns: 1fr; }
+    .exp-row { grid-template-columns: 1fr; gap: 6px; }
+    .nav-links { display: none; }
+  }
+  @media (max-width: 640px) {
+    .wrap { width: calc(100% - 32px); }
+    .hero { padding: 40px 0 64px; }
+    h1 { font-size: clamp(44px, 13.5vw, 64px); }
+    h1 em { padding-left: .3em; }
+    section { padding: 64px 0; }
+    .about, .contact { border-radius: 28px; }
+    .cases, .stats, .skills { grid-template-columns: 1fr; }
+    .stat .num { font-size: 48px; }
+    .cover { min-height: 180px; }
+    .cover .c-name { font-size: 44px; }
+  }
+
+  /* print → PDF */
+  @media print {
+    @page { margin: 14mm; }
+    body { background: #fff; font-size: 11pt; }
+    .nav, .hero-actions, .contact-links .btn-print, .hero::before, .contact::before, footer { display: none !important; }
+    .reveal { opacity: 1 !important; transform: none !important; }
+    section, .hero { padding: 18px 0; }
+    .about, .contact { border-radius: 0; background: #fff; color: var(--ink); }
+    .contact h2, .contact p, .contact .sec-num { color: var(--ink); }
+    .contact .btn { color: var(--ink); border-color: var(--line); }
+    .case, .stat, .skill, .exp-row { break-inside: avoid; box-shadow: none !important; }
+    .case:hover { transform: none; }
+    .cover { min-height: 90px; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .polaroid { transform: none; box-shadow: none; max-width: 200px; }
+    h1 { font-size: 60px; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <div class="wrap">
+    <a href="#top" class="logo">Sofia</a>
+    <div class="nav-links">
+      <a href="#about">Обо мне</a>
+      <a href="#cases">Кейсы</a>
+      <a href="#experience">Опыт</a>
+      <a href="#skills">Навыки</a>
+    </div>
+    <a href="#contact" class="btn btn-dark btn-sm">Связаться</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">SMM · таргет · AI-контент</span>
+      <h1>Софья <em>Говорущенко</em></h1>
+      <p class="role">SMM-маркетолог и таргетолог</p>
+      <p class="offer">Привожу клиентов и продажи через соцсети: <b>−36% к стоимости заявки</b> для бренда купальников, <b>+140% заказов доставки</b> для ресторана.</p>
+      <div class="chips">
+        <span class="chip">4+ года в SMM</span>
+        <span class="chip">Грузия и Черногория</span>
+        <span class="chip">Рестораны · fashion · e-commerce</span>
+        <span class="chip">Сооснователь Marketing 44</span>
+      </div>
+      <div class="hero-actions">
+        <a href="#cases" class="btn btn-dark">Смотреть кейсы <span>→</span></a>
+        <a href="#contact" class="btn btn-light">Написать мне</a>
+      </div>
+    </div>
+    <figure class="polaroid reveal">
+      <div class="photo">
+        <!-- Фото пока подгружается с Framer. Замени на assets/photo.jpg, когда файл будет в репозитории. -->
+        <img src="https://framerusercontent.com/images/M24dCrvTm3o6owECwzxcgG5OU.jpg?width=900" alt="Софья Говорущенко" loading="eager">
+      </div>
+      <figcaption>a little bit of me ✦</figcaption>
+    </figure>
+  </div>
+</header>
+
+<main>
+
+  <!-- 01 ОБО МНЕ -->
+  <section id="about">
+    <div class="wrap about reveal" style="padding: 64px clamp(24px, 5vw, 64px);">
+      <div class="about-grid">
+        <div>
+          <div class="sec-num">01 / Обо мне</div>
+          <h2>Стратегия в голове. <em>Творчество в деталях.</em></h2>
+        </div>
+        <div class="about-text">
+          <p>В SMM с 2022 года. Работаю с ресторанами, развлекательными заведениями, fashion-брендами, тату-студиями, недвижимостью и интернет-магазинами в Грузии и Черногории.</p>
+          <p>Веду соцсети от идеи до результата: <strong>стратегия, съёмки, фото и видео, блогеры, настройка и ведение таргетированной рекламы, аналитика.</strong></p>
+          <p>Сооснователь агентства <strong>Marketing 44</strong> в Черногории: подбираю и обучаю SMM-специалистов, выстраиваю процессы и контролирую качество.</p>
+          <p>Создаю реалистичные <strong>AI-фото и видео</strong> в Seedance и Kling AI, рекламные креативы и виртуальных блогеров.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 ЦИФРЫ -->
+  <section id="numbers" style="padding-top: 0;">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <div class="sec-num">02 / Результаты</div>
+          <h2>Красиво — <em>и с результатом</em></h2>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat reveal"><div class="num">4+</div><div class="lbl">года в SMM</div><div class="src">с 2022 года, Грузия и Черногория</div></div>
+        <div class="stat reveal"><div class="num">−36%</div><div class="lbl">стоимость заявки</div><div class="src">RoDaSoleil: с 2,85€ до 1,83€</div></div>
+        <div class="stat reveal"><div class="num">+220%</div><div class="lbl">бронирований столиков</div><div class="src">Biblioteka Lounge</div></div>
+        <div class="stat reveal"><div class="num">+140%</div><div class="lbl">заказов на доставку</div><div class="src">Lucky Burger</div></div>
+        <div class="stat reveal"><div class="num">14€ <small>→</small> 22€</div><div class="lbl">средний чек</div><div class="src">Lucky Burger</div></div>
+        <div class="stat reveal"><div class="num">×7</div><div class="lbl">рост аудитории</div><div class="src">Tattoo Studio 44: с 700 до 5 000+</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 КЕЙСЫ -->
+  <section id="cases" style="padding-top: 0;">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <div class="sec-num">03 / Кейсы</div>
+          <h2>Проекты, в которые <em>я вкладываюсь</em></h2>
+        </div>
+        <p class="sec-sub">У каждого бренда своя история. Вот несколько моих — с тем, что я делала, и тем, к чему это привело.</p>
+      </div>
+
+      <div class="cases">
+
+        <!-- RoDaSoleil -->
+        <article class="case wide reveal">
+          <div class="cover g1">
+            <span class="c-tag">Купальники · Черногория</span>
+            <span class="c-name">RoDaSoleil</span>
+          </div>
+          <div class="case-body">
+            <div class="case-meta">Lead SMM</div>
+            <div class="metric"><span class="num">−36%</span><span class="lbl">стоимость заявки</span></div>
+            <div>
+              <h4>Что сделала</h4>
+              <ul>
+                <li>Стратегия продвижения бренда</li>
+                <li>Съёмки, сценарии и живой видеоконтент</li>
+                <li>Обновила визуальное позиционирование бренда</li>
+              </ul>
+            </div>
+            <p class="result"><b>Результат:</b> стоимость заявки снизилась с 2,85€ до 1,83€.</p>
+            <a class="case-link" href="https://www.instagram.com/rodasoleil.cg/" target="_blank" rel="noopener">Смотреть в Instagram <span>→</span></a>
+          </div>
+        </article>
+
+        <!-- Biblioteka -->
+        <article class="case reveal">
+          <div class="cover g2">
+            <span class="c-tag">Лаунж-бар · Черногория</span>
+            <span class="c-name">Biblioteka Lounge</span>
+            <span class="note">мой любимый кейс</span>
+          </div>
+          <div class="case-body">
+            <div class="case-meta">SMM</div>
+            <div class="metric"><span class="num">+220%</span><span class="lbl">бронирований столиков</span></div>
+            <div>
+              <h4>Что сделала</h4>
+              <ul>
+                <li>Контент и Reels</li>
+                <li>Продвижение мероприятий</li>
+                <li>Работа с блогерами</li>
+              </ul>
+            </div>
+            <p class="result"><b>Результат:</b> +2 800 подписчиков органически за 3–4 месяца без рекламы. Аудитория аккаунта — 17 800+.</p>
+          </div>
+        </article>
+
+        <!-- Lucky -->
+        <article class="case reveal">
+          <div class="cover g3">
+            <span class="c-tag">Ресторан и караоке · с 2024</span>
+            <span class="c-name">Lucky Burger &amp; Karaoke</span>
+          </div>
+          <div class="case-body">
+            <div class="case-meta">SMM двух заведений</div>
+            <div class="metric"><span class="num">+140%</span><span class="lbl">заказов на доставку</span></div>
+            <div>
+              <h4>Что сделала</h4>
+              <ul>
+                <li>Визуальные концепции двух заведений</li>
+                <li>Съёмки и Reels</li>
+                <li>Афиши и промокампании</li>
+              </ul>
+            </div>
+            <p class="result"><b>Результат:</b> средний чек Lucky Burger вырос с 14€ до 22€.</p>
+          </div>
+        </article>
+
+        <!-- Tattoo 44 -->
+        <article class="case reveal">
+          <div class="cover g4">
+            <span class="c-tag">Тату-студия · Черногория · с 2025</span>
+            <span class="c-name">Tattoo Studio 44</span>
+          </div>
+          <div class="case-body">
+            <div class="case-meta">Полное ведение соцсетей</div>
+            <div class="metric"><span class="num">700 → 5 000+</span><span class="lbl">подписчиков</span></div>
+            <div>
+              <h4>Что сделала</h4>
+              <ul>
+                <li>Ведение соцсетей под ключ</li>
+                <li>Съёмки мастеров и работ</li>
+                <li>Рекламные запуски</li>
+              </ul>
+            </div>
+            <p class="result"><b>Результат:</b> студию узнают в трёх городах.</p>
+          </div>
+        </article>
+
+        <!-- AIONIS -->
+        <article class="case reveal">
+          <div class="cover g5">
+            <span class="c-tag">Fashion e-commerce · Грузия</span>
+            <span class="c-name">AIONIS</span>
+          </div>
+          <div class="case-body">
+            <div class="case-meta">Основатель · бренд с нуля</div>
+            <div class="metric"><span class="num">180 000+</span><span class="lbl">органического охвата в месяц</span></div>
+            <div>
+              <h4>Что сделала</h4>
+              <ul>
+                <li>Создала бренд с нуля</li>
+                <li>Контент для Instagram и Telegram</li>
+                <li>Таргетированная реклама и работа с командой</li>
+              </ul>
+            </div>
+            <p class="result"><b>Результат:</b> 2 800+ целевых подписчиков по ≈0,15€ за подписчика.</p>
+          </div>
+        </article>
+
+        <!-- Marketing 44 -->
+        <article class="case reveal">
+          <div class="cover g6">
+            <span class="c-tag">Маркетинговое агентство · Черногория</span>
+            <span class="c-name">Marketing 44</span>
+          </div>
+          <div class="case-body">
+            <div class="case-meta">Сооснователь · руководитель SMM</div>
+            <div class="metric"><span class="num">Команда</span><span class="lbl">агентство, которое мы создаём</span></div>
+            <div>
+              <h4>Что делаю</h4>
+              <ul>
+                <li>Подбор и обучение SMM-специалистов</li>
+                <li>Стажировки и контроль качества</li>
+                <li>Рекламные концепции для клиентов</li>
+              </ul>
+            </div>
+            <p class="result">Помогаю команде и клиентам двигаться в одном направлении.</p>
+            <a class="case-link" href="https://agency44.pro/ru/" target="_blank" rel="noopener">Сайт агентства <span>→</span></a>
+          </div>
+        </article>
+
+        <!-- Vista -->
+        <article class="case reveal">
+          <div class="cover g7">
+            <span class="c-tag">Ресторан · Черногория · с 2026</span>
+            <span class="c-name">Vista</span>
+          </div>
+          <div class="case-body">
+            <div class="case-meta">Контент и продвижение</div>
+            <div class="metric"><span class="num">Атмосфера</span><span class="lbl">контент, который её передаёт</span></div>
+            <div>
+              <h4>Что делаю</h4>
+              <ul>
+                <li>Съёмки блюд и интерьера, Reels</li>
+                <li>Работа с блогерами</li>
+                <li>AI-обработка фотографий блюд</li>
+                <li>Участие в запуске таргетированной рекламы</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <h3 class="sub-head reveal">AI-контент и виртуальные блогеры</h3>
+      <div class="cases">
+
+        <!-- Digital Soul -->
+        <article class="case reveal">
+          <div class="cover g8">
+            <span class="c-tag">AI-видео · виртуальные блогеры</span>
+            <span class="c-name">Digital Soul</span>
+            <span class="note">детали под NDA ✦</span>
+          </div>
+          <div class="case-body">
+            <div class="case-meta">Реалистичные цифровые персонажи</div>
+            <div>
+              <h4>Что делаю</h4>
+              <ul>
+                <li>Разработка образов персонажей</li>
+                <li>Генерация сцен в Seedance и Kling AI</li>
+                <li>Движения и постоянство внешности</li>
+                <li>Монтаж и постобработка</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- Boody Mary -->
+        <article class="case reveal">
+          <div class="cover g9">
+            <span class="c-tag">AI-модель · TikTok · личный проект</span>
+            <span class="c-name">Boody Mary</span>
+          </div>
+          <div class="case-body">
+            <div class="case-meta">Персонаж, генерация, сценарии, монтаж</div>
+            <div class="metric"><span class="num">112 200</span><span class="lbl">просмотров у топ-видео</span></div>
+            <div>
+              <h4>Что сделала</h4>
+              <ul>
+                <li>Создала AI-персонажа</li>
+                <li>Генерация фото и видео</li>
+                <li>Сценарии и монтаж</li>
+              </ul>
+            </div>
+            <p class="result"><b>Результат:</b> 1 510 подписчиков без рекламы, ещё одно видео — 100 600 просмотров.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 ОПЫТ -->
+  <section id="experience" style="padding-top: 0;">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <div class="sec-num">04 / Опыт</div>
+          <h2>Где ещё <em>я работала</em></h2>
+        </div>
+      </div>
+      <div class="exp">
+        <div class="exp-row reveal">
+          <div class="co">S7 Airlines</div>
+          <div class="pos">Фоторедактор журнала<small>2022 — настоящее время</small></div>
+          <div class="desc">Отбор фотографий, ретушь, цветокоррекция и контроль качества.</div>
+        </div>
+        <div class="exp-row reveal">
+          <div class="co">Lounge.ge</div>
+          <div class="pos">SMM · кафе, Грузия<small>2022 — 2025</small></div>
+          <div class="desc">Соцсети, съёмки, блогеры и рекламные интеграции.</div>
+        </div>
+        <div class="exp-row reveal">
+          <div class="co">SM_Investment</div>
+          <div class="pos">Контент · недвижимость<small>2025 — 2026</small></div>
+          <div class="desc">Съёмки объектов, сценарии, Reels и TikTok.</div>
+        </div>
+        <div class="exp-row reveal">
+          <div class="co">Astory.Grooming</div>
+          <div class="pos">SMM-консультант<small>Тбилиси</small></div>
+          <div class="desc">Визуальная концепция, видеоконтент и обучение владельца.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 НАВЫКИ -->
+  <section id="skills" style="padding-top: 0;">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <div class="sec-num">05 / Навыки</div>
+          <h2>Что <em>всегда со мной</em></h2>
+        </div>
+      </div>
+      <div class="skills">
+        <div class="skill reveal">
+          <h3>SMM и таргет</h3>
+          <ul>
+            <li>Контент-стратегии</li><li>Instagram</li><li>TikTok</li><li>Telegram</li>
+            <li>Позиционирование</li><li>Копирайтинг</li><li>Запуск таргета</li>
+            <li>Оптимизация рекламы</li><li>Блогеры</li><li>Аналитика</li>
+          </ul>
+        </div>
+        <div class="skill reveal">
+          <h3>Управление</h3>
+          <ul>
+            <li>Руководство проектами</li><li>Подбор специалистов</li><li>Обучение команды</li>
+            <li>Стажировки</li><li>Координация</li><li>Контроль качества</li>
+          </ul>
+        </div>
+        <div class="skill reveal">
+          <h3>Продакшн</h3>
+          <ul>
+            <li>Организация съёмок</li><li>Фото и видео</li><li>Reels и TikTok</li>
+            <li>Сценарии</li><li>Рекламные ролики</li><li>Афиши и креативы</li>
+            <li>Ретушь</li><li>Цветокоррекция</li>
+          </ul>
+        </div>
+        <div class="skill reveal">
+          <h3>AI</h3>
+          <ul>
+            <li>Kling AI</li><li>Seedance</li><li>Nano Banana</li>
+            <li>AI-фото и видео</li><li>Виртуальные блогеры</li><li>Prompt engineering</li>
+            <li>ChatGPT · Gemini · DeepSeek · Grok</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 КОНТАКТЫ -->
+  <section id="contact-wrap" style="padding-top: 0;">
+    <div class="wrap">
+      <div class="contact reveal" id="contact">
+        <div class="sec-num">06 / Сотрудничество</div>
+        <h2>Let’s work <em>together</em> ✦</h2>
+        <p>Давайте создадим что-то красивое и полезное.</p>
+        <div class="contact-links">
+          <!-- TODO: подставить настоящие контакты -->
+          <a class="btn btn-pink todo" href="#contact">Telegram · @ник</a>
+          <a class="btn todo" href="#contact">Email · почта</a>
+          <a class="btn todo" href="#contact">Instagram · @ник</a>
+          <button class="btn btn-print" type="button" onclick="window.print()">Сохранить резюме в PDF</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Софья Говорущенко</span>
+    <span>SMM · таргет · AI-контент</span>
+  </div>
+</footer>
+
+<script>
+  // тень у меню при прокрутке
+  const nav = document.getElementById('nav');
+  const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 10);
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  // плавное появление блоков
+  const items = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    items.forEach((el) => io.observe(el));
+  } else {
+    items.forEach((el) => el.classList.add('in'));
+  }
+  // при печати показать всё
+  window.addEventListener('beforeprint', () => items.forEach((el) => el.classList.add('in')));
+</script>
+</body>
+</html>
