@@ -255,22 +255,6 @@
   .marquee-group i { font-style: normal; color: var(--rose); font-size: 14px; }
   @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 
-  /* process */
-  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; counter-reset: step; }
-  .step {
-    position: relative; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
-    padding: 28px 26px 30px; overflow: hidden;
-  }
-  .step .n { font-family: var(--serif); font-style: italic; font-size: 64px; line-height: 1; color: var(--rose); opacity: .55; margin-bottom: 18px; }
-  .step h3 { font-size: 19px; font-weight: 700; margin-bottom: 10px; }
-  .step p { color: var(--ink-2); font-size: 15px; }
-  .step::after {
-    content: ""; position: absolute; left: 26px; right: 26px; bottom: 0; height: 3px; border-radius: 3px 3px 0 0;
-    background: linear-gradient(90deg, var(--rose), var(--rose-deep)); transform: scaleX(0); transform-origin: left;
-    transition: transform .9s ease .2s;
-  }
-  .step.in::after { transform: scaleX(1); }
-
   /* reveal */
   .reveal { opacity: 0; transform: translateY(24px); transition: opacity .8s ease, transform .8s ease; }
   .reveal.in { opacity: 1; transform: none; }
@@ -285,7 +269,7 @@
     .hero-grid, .about-grid { grid-template-columns: 1fr; gap: 40px; }
     .polaroid { margin: 0 auto; max-width: 300px; }
     .stats { grid-template-columns: repeat(2, 1fr); }
-    .skills, .steps { grid-template-columns: repeat(2, 1fr); }
+    .skills { grid-template-columns: repeat(2, 1fr); }
     .case.wide { grid-template-columns: 1fr; }
     .exp-row { grid-template-columns: 1fr; gap: 6px; }
     .nav-links { display: none; }
@@ -297,7 +281,7 @@
     h1 em { padding-left: .3em; }
     section { padding: 64px 0; }
     .about, .contact { border-radius: 28px; }
-    .cases, .stats, .skills, .steps { grid-template-columns: 1fr; }
+    .cases, .stats, .skills { grid-template-columns: 1fr; }
     .marquee-group span { font-size: 22px; }
     .stat .num { font-size: 48px; }
     .cover { min-height: 180px; }
@@ -330,7 +314,6 @@
     <div class="nav-links">
       <a href="#about">Обо мне</a>
       <a href="#cases">Кейсы</a>
-      <a href="#process">Подход</a>
       <a href="#experience">Опыт</a>
       <a href="#skills">Навыки</a>
     </div>
@@ -643,47 +626,12 @@
     </div>
   </section>
 
-  <!-- 04 ПОДХОД -->
-  <section id="process" style="padding-top: 0;">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <div>
-          <div class="sec-num">04 / Подход</div>
-          <h2>Как я <em>работаю</em></h2>
-        </div>
-        <p class="sec-sub">Не просто красивая лента, а система, где каждый шаг ведёт к заявкам и продажам.</p>
-      </div>
-      <div class="steps">
-        <div class="step reveal">
-          <div class="n">01</div>
-          <h3>Стратегия</h3>
-          <p>Разбираю бизнес, аудиторию и конкурентов. Определяю позиционирование и составляю контент-план.</p>
-        </div>
-        <div class="step reveal">
-          <div class="n">02</div>
-          <h3>Контент и съёмки</h3>
-          <p>Организую съёмки, пишу сценарии, снимаю Reels. Подключаю блогеров и AI-визуал.</p>
-        </div>
-        <div class="step reveal">
-          <div class="n">03</div>
-          <h3>Таргет</h3>
-          <p>Запускаю и оптимизирую рекламу, чтобы снижать стоимость заявки и приводить клиентов.</p>
-        </div>
-        <div class="step reveal">
-          <div class="n">04</div>
-          <h3>Аналитика</h3>
-          <p>Считаю заявки, бронирования и стоимость. То, что работает, масштабирую.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 05 ОПЫТ -->
+  <!-- 04 ОПЫТ -->
   <section id="experience" style="padding-top: 0;">
     <div class="wrap">
       <div class="sec-head reveal">
         <div>
-          <div class="sec-num">05 / Опыт</div>
+          <div class="sec-num">04 / Опыт</div>
           <h2>Где ещё <em>я работала</em></h2>
         </div>
       </div>
@@ -717,7 +665,7 @@
     <div class="wrap">
       <div class="sec-head reveal">
         <div>
-          <div class="sec-num">06 / Навыки</div>
+          <div class="sec-num">05 / Навыки</div>
           <h2>Что <em>всегда со мной</em></h2>
         </div>
       </div>
@@ -761,7 +709,7 @@
   <section id="contact-wrap" style="padding-top: 0;">
     <div class="wrap">
       <div class="contact reveal" id="contact">
-        <div class="sec-num">07 / Сотрудничество</div>
+        <div class="sec-num">06 / Сотрудничество</div>
         <h2>Let’s work <em>together</em> ✦</h2>
         <p>Давайте создадим что-то красивое и полезное.</p>
         <div class="contact-links">
