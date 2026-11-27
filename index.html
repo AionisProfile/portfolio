@@ -186,7 +186,12 @@
   .case-link span { transition: transform .2s; }
   .case-link:hover span { transform: translateX(4px); }
 
-  .sub-head { font-family: var(--serif); font-style: italic; font-size: 34px; margin: 64px 0 22px; }
+  .sub-row { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; margin: 64px 0 22px; }
+  .sub-head { font-family: var(--serif); font-style: italic; font-size: 34px; font-weight: 500; }
+  .case-links { margin-top: auto; display: flex; gap: 22px; flex-wrap: wrap; }
+  .case-links .case-link { margin-top: 0; }
+  .co-link span { font-size: .55em; color: var(--rose-deep); vertical-align: super; }
+  .co-link:hover { color: var(--rose-deep); }
 
   /* experience */
   .exp { border-top: 1px solid var(--line); }
@@ -423,7 +428,7 @@
         <!-- Lucky -->
         <article class="case reveal">
           <div class="cover g3">
-            <span class="c-tag">Ресторан и караоке · с 2024</span>
+            <span class="c-tag">Ресторан и караоке · Будва · с 2024</span>
             <span class="c-name">Lucky Burger &amp; Karaoke</span>
           </div>
           <div class="case-body">
@@ -438,6 +443,10 @@
               </ul>
             </div>
             <p class="result"><b>Результат:</b> средний чек Lucky Burger вырос с 14€ до 22€.</p>
+            <div class="case-links">
+              <a class="case-link" href="https://www.instagram.com/lucky_burger.budva/" target="_blank" rel="noopener">Lucky Burger <span>→</span></a>
+              <a class="case-link" href="https://www.instagram.com/lucky_karaoke.budva/" target="_blank" rel="noopener">Lucky Karaoke <span>→</span></a>
+            </div>
           </div>
         </article>
 
@@ -459,6 +468,7 @@
               </ul>
             </div>
             <p class="result"><b>Результат:</b> студию узнают в трёх городах.</p>
+            <a class="case-link" href="https://www.instagram.com/tattoo_studio_44/" target="_blank" rel="noopener">Смотреть в Instagram <span>→</span></a>
           </div>
         </article>
 
@@ -480,6 +490,7 @@
               </ul>
             </div>
             <p class="result"><b>Результат:</b> 2 800+ целевых подписчиков по ≈0,15€ за подписчика.</p>
+            <a class="case-link" href="https://www.instagram.com/aionis.ge/" target="_blank" rel="noopener">Смотреть в Instagram <span>→</span></a>
           </div>
         </article>
 
@@ -508,7 +519,7 @@
         <!-- Vista -->
         <article class="case reveal">
           <div class="cover g7">
-            <span class="c-tag">Ресторан · Черногория · с 2026</span>
+            <span class="c-tag">Ресторан · Будва · с 2026</span>
             <span class="c-name">Vista</span>
           </div>
           <div class="case-body">
@@ -523,12 +534,16 @@
                 <li>Участие в запуске таргетированной рекламы</li>
               </ul>
             </div>
+            <a class="case-link" href="https://www.instagram.com/vista.budva/" target="_blank" rel="noopener">Смотреть в Instagram <span>→</span></a>
           </div>
         </article>
 
       </div>
 
-      <h3 class="sub-head reveal">AI-контент и виртуальные блогеры</h3>
+      <div class="sub-row reveal">
+        <h3 class="sub-head">AI-контент и виртуальные блогеры</h3>
+        <a class="btn btn-dark btn-sm" href="https://drive.google.com/drive/folders/16aV0JxiPfvx3H2_xVvtIof0KrK6bBtkk" target="_blank" rel="noopener">Смотреть мои AI-видео <span>→</span></a>
+      </div>
       <div class="cases">
 
         <!-- Digital Soul -->
@@ -549,6 +564,7 @@
                 <li>Монтаж и постобработка</li>
               </ul>
             </div>
+            <a class="case-link" href="https://drive.google.com/drive/folders/16aV0JxiPfvx3H2_xVvtIof0KrK6bBtkk" target="_blank" rel="noopener">Примеры AI-видео <span>→</span></a>
           </div>
         </article>
 
@@ -593,7 +609,7 @@
           <div class="desc">Отбор фотографий, ретушь, цветокоррекция и контроль качества.</div>
         </div>
         <div class="exp-row reveal">
-          <div class="co">Lounge.ge</div>
+          <div class="co"><a class="co-link" href="https://www.instagram.com/lounge.ge/" target="_blank" rel="noopener">Lounge.ge <span>↗</span></a></div>
           <div class="pos">SMM · кафе, Грузия<small>2022 — 2025</small></div>
           <div class="desc">Соцсети, съёмки, блогеры и рекламные интеграции.</div>
         </div>
