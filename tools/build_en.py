@@ -143,6 +143,8 @@ P=[
 ('<li>Генерация фото и видео</li>','<li>Photo and video generation</li>'),
 ('<li>Сценарии и монтаж</li>','<li>Scripts and editing</li>'),
 (' 1 510 подписчиков без рекламы, ещё одно видео — 100 600 просмотров.',' 1,510 followers with no ads; another video got 100,600 views.'),
+('data-on="Звук включён" data-off="Включить звук">🔈 Включить звук</button>','data-on="Sound on" data-off="Turn on sound">🔈 Turn on sound</button>'),
+('aria-label="AI-видео ','aria-label="AI video '),
 # Experience
 ('04 / Опыт','04 / Experience'),
 ('<h2>Где ещё <em>я работала</em></h2>','<h2>Where else <em>I’ve worked</em></h2>'),

@@ -204,6 +204,22 @@
   .co-link span { font-size: .55em; color: var(--rose-deep); vertical-align: super; }
   .co-link:hover { color: var(--rose-deep); }
 
+  /* AI video reel */
+  .reel { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; margin-top: 22px; }
+  .vid { position: relative; aspect-ratio: 16 / 9; border-radius: var(--radius); overflow: hidden; background: #1d1620; cursor: pointer; }
+  .vid video { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .vid-num {
+    position: absolute; top: 16px; left: 18px; font-family: var(--serif); font-style: italic; font-size: 26px; color: #fff;
+    text-shadow: 0 2px 12px rgba(0,0,0,.45); pointer-events: none;
+  }
+  .vid-sound {
+    position: absolute; bottom: 14px; left: 14px; border: 0; cursor: pointer;
+    background: rgba(255,255,255,.9); color: var(--plum); font-family: var(--sans); font-weight: 600; font-size: 13px;
+    padding: 7px 14px; border-radius: 999px; transition: background .2s;
+  }
+  .vid-sound:hover { background: #fff; }
+  .vid.sound-on .vid-sound { background: var(--rose); color: #fff; }
+
   /* experience */
   .exp { border-top: 1px solid var(--line); }
   .exp-row {
@@ -283,7 +299,7 @@
     h1 em { padding-left: .3em; }
     section { padding: 64px 0; }
     .about, .contact { border-radius: 28px; }
-    .cases, .stats, .skills { grid-template-columns: 1fr; }
+    .cases, .stats, .skills, .reel { grid-template-columns: 1fr; }
     .marquee-group span { font-size: 22px; }
     .stat .num { font-size: 48px; }
     .cover, .cover.has-img, .cover.logo-cover, .case.wide .cover.has-img { min-height: 280px; }
@@ -296,7 +312,7 @@
   @media print {
     @page { margin: 14mm; }
     body { background: #fff; font-size: 11pt; }
-    .nav, .marquee, .hero-actions, .contact-links .btn-print, .hero::before, .contact::before, footer { display: none !important; }
+    .nav, .marquee, .reel, .hero-actions, .contact-links .btn-print, .hero::before, .contact::before, footer { display: none !important; }
     .reveal { opacity: 1 !important; transform: none !important; }
     section, .hero { padding: 18px 0; }
     .about, .contact { border-radius: 0; background: #fff; color: var(--ink); }

@@ -118,5 +118,33 @@
     nums.forEach((el) => io2.observe(el));
   }
 
+  // ---------- AI-видео: играют без звука, когда видны; клик включает звук ----------
+  const vids = [...document.querySelectorAll('.vid')];
+  const setSound = (fig, on) => {
+    const v = fig.querySelector('video'), b = fig.querySelector('.vid-sound');
+    v.muted = !on;
+    fig.classList.toggle('sound-on', on);
+    b.textContent = (on ? '🔊 ' + b.dataset.on : '🔈 ' + b.dataset.off);
+  };
+  vids.forEach((fig) => {
+    fig.addEventListener('click', () => {
+      const on = fig.querySelector('video').muted;
+      vids.forEach((f) => { if (f !== fig) setSound(f, false); });
+      setSound(fig, on);
+      const v = fig.querySelector('video');
+      if (v.paused) v.play().catch(() => {});
+    });
+  });
+  if ('IntersectionObserver' in window) {
+    const io3 = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        const v = e.target.querySelector('video');
+        if (e.isIntersecting) { v.preload = 'auto'; v.play().catch(() => {}); }
+        else { v.pause(); setSound(e.target, false); }
+      });
+    }, { threshold: 0.5 });
+    vids.forEach((fig) => io3.observe(fig));
+  }
+
   // при печати показать всё
   window.addEventListener('beforeprint', () => items.forEach((el) => el.classList.add('in')));
